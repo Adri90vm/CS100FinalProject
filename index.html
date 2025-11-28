@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CodePen — Clone (práctica)</title>
+
+  <!-- Tipografía -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100&icon_names=keyboard_arrow_down,search" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#">
+        <img width="250" height="50"src="https://blog.codepen.io/wp-content/uploads/2022/01/codepen-wordmark-display-inside-white@10x.png" alt="CodePen Logo as SVG" />
+      </a>
+
+      <nav class="main-nav" aria-label="Menú principal">
+
+        <div class="title" aria-label="titulo de barra">
+          <h1>EXPLORE</h1>
+        </div>
+
+        <ul>
+          <li><a href="#">Pens</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Posts</a></li>
+          <li><a href="#">Collections</a></li>
+          <li><a href="#">Spark <span class="material-symbols-outlined">keyboard_arrow_down</span></a></a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn create" href="#">Create <span class="material-symbols-outlined key">keyboard_arrow_down</span></a>
+        <span class="material-symbols-outlined src">search</span>
+        <a class="btn LogIn" href="#">Log In</a>
+        <a class="btn signup" href="#">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="hero">
+    <div class="container hero-inner">
+      <section class="hero-copy">
+        <h1>CodePen is a <span class="highlight">social development environment</span> for front-end designers and developers. <span class="wave">👋</span></h1>
+        <p class="lead">It’s the best place to build and deploy a website, show off your work, build test cases, and find inspiration.</p>
+
+        <div class="hero-cta">
+          <a class="btn primary large" href="#">Sign Up for Free</a>
+          <a class="btn neutral large" href="#">Learn More</a>
+        </div>
+      </section>
+
+      <aside class="hero-image">
+        <div class="image-label">
+          <span class="label-white">This is</span>
+          <span class="label-blue">CodePen Projects!</span>
+        </div>
+        <img src="https://i.imgur.com/lmr7a8E.png" alt="Preview de CodePen (captura)" />
+      </aside>
+    </div>
+  </main>
+
+  <!-- INFO BAR -->
+  <section class="info-bar">
+    <div class="container info-grid">
+      <div class="grid">CodePen for <strong class="high">TEAMS</strong></div>
+      <div class="grid">CodePen for <strong class="high">EDUCATION</strong></div>
+      <div class="grid">CodePen for <strong class="high">PRIVACY</strong></div>
+      <div class="grid">CodePen for <strong class="high">WRITING</strong></div>
+    </div>
+  </section>
+</body>
+</html>
+
